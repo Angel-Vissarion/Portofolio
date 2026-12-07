@@ -512,3 +512,14 @@ footer .wrap {
         padding-top: 3.5rem;
     }
 }
+
+/* ----- Social Links ----- */
+
+.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
